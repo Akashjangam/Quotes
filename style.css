@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Arial, sans-serif;
+    background:#e6e6e6;
+    background-image: repeating-linear-gradient(
+        45deg,
+        #ddd 0px,
+        #ddd 2px,
+        #eee 2px,
+        #eee 10px
+    );
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+.quote-box{
+    background:white;
+    padding:30px;
+    width:800px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    animation:fadeIn 0.4s ease;
+}
+
+.quote-text{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.quote-icon{
+    font-size:40px;
+    color:#333;
+}
+
+#quote{
+    font-size:44px;
+    color:#333;
+    line-height:1.4;
+}
+
+#author{
+    margin-top:15px;
+    font-style:italic;
+    color:#666;
+}
+
+.buttons{
+    margin-top:20px;
+    display:flex;
+    justify-content:space-between;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    background:#333;
+    color:white;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#555;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
